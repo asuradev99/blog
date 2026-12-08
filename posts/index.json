@@ -1,6 +1,16 @@
 {
-  "generated": "2026-11-23T02:22:34.172Z",
+  "generated": "2026-12-08T05:55:01.680Z",
   "posts": [
+    {
+      "title": "2026-12-07",
+      "path": "posts/2026-12-07.html",
+      "tags": [
+        "daily",
+        "mit",
+        "cmp"
+      ],
+      "date": "2026-12-07"
+    },
     {
       "title": "2026-11-22",
       "path": "posts/2026-11-22.html",
