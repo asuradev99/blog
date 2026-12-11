@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-08T05:55:01.680Z",
+  "generated": "2026-12-11T21:42:27.234Z",
   "posts": [
+    {
+      "title": "I will never be good enough, and that's alright",
+      "path": "posts/never-good-enough.html",
+      "tags": [
+        "philosophy",
+        "academics",
+        "mit",
+        "anxiety"
+      ],
+      "date": "2026-12-11"
+    },
     {
       "title": "2026-12-07",
       "path": "posts/2026-12-07.html",
