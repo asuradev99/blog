@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-13T05:09:18.992Z",
+  "generated": "2026-12-13T08:36:30.442Z",
   "posts": [
+    {
+      "title": "A practical principle for caring (WIP)",
+      "path": "posts/practical-principle-for-caring.html",
+      "tags": [
+        "wip",
+        "philosophy"
+      ],
+      "date": "2026-12-13"
+    },
     {
       "title": "2026-12-12",
       "path": "posts/2026-12-12.html",
