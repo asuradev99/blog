@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T06:15:28.208Z",
+  "generated": "2026-12-27T06:19:01.632Z",
   "posts": [
     {
       "title": "An argument against moral responsibility: outline (WIP)",
@@ -539,6 +539,15 @@
         "philosophy"
       ],
       "date": "2024-12-31"
+    },
+    {
+      "title": "What Free Will Means to Me",
+      "path": "posts/what-free-will-means-to-me.html",
+      "tags": [
+        "free will",
+        "philosophy"
+      ],
+      "date": "2024-12-03"
     },
     {
       "title": "2024-11-23",
