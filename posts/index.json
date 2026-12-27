@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-13T08:36:30.442Z",
+  "generated": "2026-12-27T05:47:18.073Z",
   "posts": [
+    {
+      "title": "An argument against moral responsibility",
+      "path": "posts/argument-against-moral-responsibility.html",
+      "tags": [
+        "free will",
+        "important"
+      ],
+      "date": "2026-12-27"
+    },
     {
       "title": "A practical principle for caring (WIP)",
       "path": "posts/practical-principle-for-caring.html",
