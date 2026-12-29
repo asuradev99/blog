@@ -55,6 +55,7 @@
       /* Content-only footer styling */
       .content-footer.footer { text-align: center; padding: 18px 0; opacity: .8; }
       .ghost { background: transparent; color: var(--muted, #9aa4b2); border: 1px solid var(--border, #1f2635); padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+      .rss-link { text-decoration: none; font-size: 14px; }
       .ghost:hover { color: var(--text,#e5e7eb); border-color: var(--accent-2,#7dd3fc); }
     `;
     document.head.appendChild(s);
@@ -94,12 +95,18 @@
         <button id="search-clear" type="button" class="ghost tiny" aria-label="Clear search">×</button>
       </form>
       <div class="topbar-actions">
+        <a class="ghost rss-link" href="${toRootHref('feed.xml')}" title="Subscribe via RSS">RSS</a>
         <select id="font-select" aria-label="Choose font">
           <option value="">System Default</option>
           <option value="Consolas, monospace">Consolas</option>
           <option value="'Source Code Pro', monospace">Source Code Pro</option>
         </select>
       </div>`;
+
+    const feed = document.createElement('link');
+    feed.rel = 'alternate'; feed.type = 'application/rss+xml';
+    feed.title = "Ethan's Personal Blog"; feed.href = toRootHref('feed.xml');
+    document.head.appendChild(feed);
 
     const bodyNodes = Array.from(document.body.childNodes);
 

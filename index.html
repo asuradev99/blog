@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>My Minimal Blog</title>
   <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="alternate" type="application/rss+xml" title="Ethan's Personal Blog" href="feed.xml" />
   <!-- Optional fallback manifest (used only if posts/index.json is missing) -->
   <script defer src="assets/site.js"></script>
   <style>
@@ -28,6 +29,7 @@
     </form>
 
     <div class="topbar-actions">
+      <a class="ghost rss-link" href="feed.xml" title="Subscribe via RSS">RSS</a>
       <select id="font-select" aria-label="Choose font">
         <option value="">System Default</option>
         <option value="Consolas, monospace">Consolas</option>

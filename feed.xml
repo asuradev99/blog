@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ethan's Personal Blog</title>
+    <link>https://asuradev99.github.io/blog/</link>
+    <atom:link href="https://asuradev99.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <description>I use this space to think in public and collect notes.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>An argument against moral responsibility: outline (WIP)</title>
+      <link>https://asuradev99.github.io/blog/posts/argument-against-moral-responsibility.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/argument-against-moral-responsibility.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>important</category>
+      <category>wip</category>
+      <description>Here is my argument against moral responsibility. Definitions BDMR: Basic Desert Moral Responsibility — agents can deserve blame or punishment independently of consequences. CSI: Causal-Structural Investigation — a framework that explains and responds to behavior by identifying…</description>
+      <content:encoded>&lt;p&gt;Here is my argument against moral responsibility.&lt;/p&gt;
+
+    &lt;h2&gt;Definitions&lt;/h2&gt;
+    &lt;p&gt;&lt;strong&gt;BDMR: Basic Desert Moral Responsibility&lt;/strong&gt; — agents can deserve blame or punishment independently of consequences.&lt;/p&gt;
+    &lt;p&gt;&lt;strong&gt;CSI: Causal-Structural Investigation&lt;/strong&gt; — a framework that explains and responds to behavior by identifying and intervening on its causal determinants. In particular, preventing harmful behavior from occurring in the future by removing its causal determinants.&lt;/p&gt;
+
+    &lt;h2&gt;P1. Harm-Imposing Practices&lt;/h2&gt;
+    &lt;p&gt;BDMR is used to justify practices that impose significant harm on individuals (e.g., punishment, blame, deprivation of liberty).&lt;/p&gt;
+
+    &lt;h2&gt;P2. Moral Burden of Justification&lt;/h2&gt;
+    &lt;p&gt;Any belief used to justify imposing significant harm must be supported by positive evidence that discriminates it from relevant alternatives.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;The following do NOT count as sufficient evidence:
+        &lt;ol type=&quot;a&quot;&gt;
+          &lt;li&gt;arguments from ignorance&lt;/li&gt;
+          &lt;li&gt;unfalsifiable or purely dogmatic assertions&lt;/li&gt;
+          &lt;li&gt;appeals to intuition or widespread conviction&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/li&gt;
+      &lt;li&gt;A belief that fails this evidential standard cannot serve as public justification for harm-imposing practices.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2&gt;P3. Dilemma for BDMR (Failure of Metaphysical Justification)&lt;/h2&gt;
+    &lt;p&gt;BDMR requires either ultimate responsibility or sufficient (compatibilist) responsibility:&lt;/p&gt;
+
+    &lt;h3&gt;Horn A — Ultimate Responsibility&lt;/h3&gt;
+    &lt;p&gt;In this part of the argument, the burden of those who wish to justify moral responsibility is to defend Ultimate Responsibility.&lt;/p&gt;
+    &lt;p&gt;Ultimate responsibility is the idea that our being able to do otherwise is a necessary condition for moral responsibility.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;The primary support (introspective experience of choice) is undermined by:
+        &lt;ul&gt;
+          &lt;li&gt;systematic introspective unreliability from neuroscience studies&lt;/li&gt;
+          &lt;li&gt;evolutionary debunking considerations&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Physics provides independent defeaters:
+        &lt;ul&gt;
+          &lt;li&gt;deterministic laws constrain outcomes&lt;/li&gt;
+          &lt;li&gt;quantum indeterminacy does not yield reasons-responsive control&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Libertarian accounts (e.g., Kane) fail due to:
+        &lt;ul&gt;
+          &lt;li&gt;interpretive underdetermination&lt;/li&gt;
+          &lt;li&gt;lack of a plausible amplification mechanism&lt;/li&gt;
+          &lt;li&gt;the luck objection&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;&lt;strong&gt;Conclusion:&lt;/strong&gt; No adequate evidence for ultimate responsibility.&lt;/p&gt;
+
+    &lt;h3&gt;Horn B — Sufficient Responsibility&lt;/h3&gt;
+    &lt;p&gt;Compatibilist accounts ground desert in character, values, or rational capacities.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;These features are products of factors beyond the agent's control:
+        &lt;ul&gt;
+          &lt;li&gt;genetics&lt;/li&gt;
+          &lt;li&gt;environment&lt;/li&gt;
+          &lt;li&gt;upbringing&lt;/li&gt;
+          &lt;li&gt;neurology&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Therefore: Desert grounded in such features is ultimately grounded in luck.&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;&lt;strong&gt;Conclusion:&lt;/strong&gt; Compatibilist responsibility cannot justify basic desert.&lt;/p&gt;
+
+    &lt;h2&gt;P4. Failure of Pragmatic Justification&lt;/h2&gt;
+    &lt;p&gt;BDMR lacks compelling pragmatic justification over CSI.&lt;/p&gt;
+    &lt;ol&gt;
+      &lt;li&gt;&lt;strong&gt;Burden condition (from P2):&lt;/strong&gt; Defenders of BDMR must show it is necessary or superior to CSI.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;No demonstrated necessity:&lt;/strong&gt; No clear cases establish that BDMR achieves outcomes CSI cannot.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Positive inductive evidence for CSI:&lt;/strong&gt; Transitions from desert-based to causal frameworks (e.g., mental illness, addiction, environmental harms) improve outcomes without appeal to desert.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Expansion pressure:&lt;/strong&gt; As causal understanding increases, domains once attributed to desert are reclassified in causal terms. BDMR has no principled internal stopping point.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Functional redundancy:&lt;/strong&gt; All legitimate functions of BDMR (deterrence, norm regulation, victim recognition, moral communication) can be achieved within CSI without invoking desert.&lt;/li&gt;
+    &lt;/ol&gt;
+    &lt;p&gt;&lt;strong&gt;Conclusion:&lt;/strong&gt; BDMR is not pragmatically superior to CSI or necessary.&lt;/p&gt;
+
+    &lt;h2&gt;Conclusions&lt;/h2&gt;
+    &lt;h3&gt;C1. Failure of Justification&lt;/h3&gt;
+    &lt;p&gt;BDMR lacks both:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;sufficient empirical/metaphysical justification (P3), and&lt;/li&gt;
+      &lt;li&gt;sufficient pragmatic justification (P4),&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;and therefore fails the moral burden of justification (P2).&lt;/p&gt;
+
+    &lt;h3&gt;C2. Epistemic Modesty&lt;/h3&gt;
+    &lt;p&gt;It is not yet established that CSI will fully succeed at scale as a replacement framework.&lt;/p&gt;
+
+    &lt;h3&gt;C3. Rational Policy Under Uncertainty&lt;/h3&gt;
+    &lt;p&gt;Given that:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;BDMR is unjustified (C1), and&lt;/li&gt;
+      &lt;li&gt;CSI is a viable alternative (P4), even if incomplete (C2),&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;&lt;strong&gt;Conclusion:&lt;/strong&gt; We should prioritize the development, implementation, and testing of CSI.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>A practical principle for caring (WIP)</title>
+      <link>https://asuradev99.github.io/blog/posts/practical-principle-for-caring.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/practical-principle-for-caring.html</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>wip</category>
+      <category>philosophy</category>
+      <description>There are many issues that are worth caring about, spanning climate change, poverty, war, disease, inequality, oppression, political systems, etc. There are so many issues that are worth caring about that one person cannot even begin to hope to address all of them, let alone a…</description>
+      <content:encoded>&lt;p&gt;There are many issues that are worth caring about, spanning climate change, poverty, war, disease, inequality, oppression, political systems, etc. There are so many issues that are worth caring about that one person cannot even begin to hope to address all of them, let alone a few, in a single lifetime.&lt;/p&gt;
+    &lt;p&gt;Sometimes, it feels as though social media wants you to think otherwise. Constantly, we are bombarded by messaging from all sides urging us to contribute to some issue and take an opinion. If we don't, we are told, then we are simply supporting the status quo.&lt;/p&gt;
+    &lt;p&gt;I do think it is in a sense true that remaining neutral on some issue is itself a form of opinion -- it means you don't prioritize this issue over other things. However, I don't think this is always a bad thing.&lt;/p&gt;
+    &lt;p&gt;It's important to consider what is actually important in these discussions, which is how much we have the ability to change an issue, not the opinion itself. If we have no ability to change an issue, then it doesn't really matter whether we hold an opinion on it or not.&lt;/p&gt;
+    &lt;p&gt;But one could argue that we have no fixed &quot;ability&quot; to change an issue; if we spend more effort into trying to change a particular issue, then we might increase our ability to change that issue.&lt;/p&gt;
+    &lt;p&gt;This is true, but I think that the amount of time and effort it takes to go from &quot;minimum ability&quot; eg. your vote to something larger, is so large, that you start to compete with all the other possible issues you could also care about. So there becomes an opportunity cost which effectively caps your total ability to change stuff.&lt;/p&gt;
+    &lt;p&gt;Overall, the main point I want to get to (will elaborate on later) is that&lt;/p&gt;
+    &lt;ol&gt;
+      &lt;li&gt;It's ok to be ambivalent on certain issues, provided that&lt;/li&gt;
+      &lt;li&gt;I want to spend my time pursuing a small few issues that I care about the most. For example, I care a lot about condensed matter physics, clean energy materials, mitigating climate change, and thinking about humanity/consciousness/free will. If I devote most of my time to really caring about this stuff, then I think I could make an impact much moreso than if I take up an opinion on every reddit post, for example&lt;/li&gt;
+    &lt;/ol&gt;</content:encoded>
+    </item>
+    <item>
+      <title>I will never be good enough, and that's alright</title>
+      <link>https://asuradev99.github.io/blog/posts/never-good-enough.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/never-good-enough.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>philosophy</category>
+      <category>academics</category>
+      <category>mit</category>
+      <category>anxiety</category>
+      <description>I will never be enough. At least, for my current standards. No matter how successful I am at getting into grad school, or becoming a professor, or writing papers, there will always be a little voice inside of me saying &quot;but couldn't you have done a little bit more?&quot;. &quot;Shouldn't…</description>
+      <content:encoded>&lt;p&gt;I will never be enough. At least, for my current standards. No matter how successful I am at getting into grad school, or becoming a professor, or writing papers, there will always be a little voice inside of me saying &quot;but couldn't you have done a little bit more?&quot;. &quot;Shouldn't you be trying a bit harder&quot;?&lt;/p&gt;
+
+    &lt;p&gt;When I am stressed, under pressure, these thoughts come often to me. I think about the negative consequences of failing my exam, test, or application. Usually, this becomes something of a slippery slope. For example, I imagine that if I get a B on my 8.511 exam, then I will just barely miss my chance to get into a top 10 grad school for condensed matter physics. Then, I may get into grad school, but not in the area/subject/advisor of my choice, and won't have a great time; I will struggle and then won't find a postdoc or professorship... etc.&lt;/p&gt;
+
+    &lt;p&gt;Looking at the statistics of how many aspiring physicists actually become professors is not wholly inspiring -- the chances are quite slim for each opportunity -- but, there do seem to be many chances. There is no hard and fast cutoff beyond which it is impossible to get a job in science.&lt;/p&gt;
+
+    &lt;p&gt;So, coming back to the fundamental reason why I am striving. Why do I care so much, about getting top grades, into a top grad school? Well, to state the obvious, it maximizes my chances of getting a &quot;good&quot;, stable, well-funded career in science. Of course, there are many unknown variables, such as AI, which are significantly changing the job market in physics and STEM more broadly. But, beside that, I can still try to maximize my chances of getting in somewhere. Anyways, Why do I want to get a prestigious job in science? Well, fundamentally I just want a reliable way to learn about and discover new things that benefits humanity tangibly in some way. That's basically it -- my entire motivation can be summed up to that statement. I will call this my Primary (P) motivation. Prestige, h-index, Nobel Prizes -- motivation P' -- are all nice to have, but not really the main essential thing that drives my passion for STEM.&lt;/p&gt;
+
+    &lt;p&gt;Does religiously trying to maximize my chances at getting the most prestigious opportunities fit with this goal? Only up to a point. Of course, prestige matters; it determines funding, how well your work is received by the broader scientific community and the general public, your scientific network, and most importantly job opportunities. But I think there is a point where the drive to maximize prestige is no longer worth the anxiety it causes.&lt;/p&gt;
+
+    &lt;p&gt;I am reminded by the Taoist? tale of a frustrated young man who had limited success and is studying for the government exams, and really wants to get a prestigious government spot. After talking to an old man in a roadside inn, he envisions his life as a high-ranking minister in some government official's court. He marries well, has a big family, but there is still a great deal of problems, such as political slander, opponents seeking to win favour over him, or court politics more generally. Thus he realizes that glory, power, prestige are fleeting, subject to the whim of fate.&lt;/p&gt;
+
+    &lt;p&gt;My situation is similar. Currently my main underlying motivation is P, but I am obsessed with P' as a means of reaching P. It is of course true that P' implies P, or at least significantly aids in reaching P. But the conclusion of an implication can be true even if the premise is false; it is not clear to me the degree to which P' is necessary for P. Yes, the institution of science is competitive -- Yes, a person who achieves P' and P will have many advantages over a person who only achieves P. But in the process of pursuing P' and P, that person (let's say me in this case) will incur a great psychological cost, that is the cost of anxiety over not getting P'.&lt;/p&gt;
+
+    &lt;p&gt;After walking around at MRS, I have realized that there is plenty of very interesting science from all sorts of people in all disciplines -- from large or small universities. Science, I believe, is not about the ranking of your school, where you come from, what your age is, your gender, how much money you have or other subjective personal attributes, despite unfortunate institutional biases which depend on these factors. I don't quite know exactly what science is about, but what I can say is that it is certainly NOT based on prestige alone. The essence of science is not a competition, but a collaborate effort to expand the knowledge of humanity. Any new result, so long as it can be verified and stand up to the rigors of peer review, etc., is an advancement of this purpose.&lt;/p&gt;
+
+    &lt;p&gt;I am potentially happy to live a life doing quieter science, that is maybe less prestigious, doesn't get a nobel prize, cited as often as big names do, not necessarily as well-known, not at a top-10 university in my field. But if that subject is interesting to me, makes my mind tick, keeps me up at night, entertains me, and a decent amount of other people care about it or it has some impact outside of the narrow field it came from, I think it will be a life well lived. And I think this goal, this P, can be achieved at a much wider variety of scenarios than P'.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>thoughts on AI</title>
+      <link>https://asuradev99.github.io/blog/posts/thoughts-on-ai.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/thoughts-on-ai.html</guid>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 GMT</pubDate>
+      <category>ai</category>
+      <category>math</category>
+      <category>philosophy</category>
+      <description>I wanted to write down some thoughts about AI. AI's alleged proof of the Riemann hypothesis, even if it turns out to be wrong, has solidified my conviction that the old problem-solving pen and paper way of doing math research is pretty much dead. That is fairly obvious; what is…</description>
+      <content:encoded>&lt;p&gt;I wanted to write down some thoughts about AI. AI's alleged proof of the Riemann hypothesis, even if it turns out to be wrong, has solidified my conviction that the old problem-solving pen and paper way of doing math research is pretty much dead. That is fairly obvious; what is not obvious is what is going to come. If we extrapolate this trend of AI expansion, what will be left for humans?&lt;/p&gt;
+    &lt;p&gt;I am not, at present, depressed with the scenario that AI will leave &lt;em&gt;nothing&lt;/em&gt; for humans as I don't know how plausible this is.&lt;/p&gt;
+    &lt;p&gt;One thing which has struck me is, most people are talking about AI's ability to solve problems. But what about AI's ability to come up with novel, interesting problems? The RH didn't just fall out of a hat; it came from somewhere. There is very little exposition on the process of how people come up with interesting questions, conjectures, etc. That is likely because it is a very subjective endeavour. But, ironically enough, subjective things are more immune to being overtaken by AI. So I think any discussion of AI absorbing mathematics must also account for how AI will completely replace our ability to ask interesting questions as well.&lt;/p&gt;
+    &lt;p&gt;Let's suppose the worst-case hypothetical scenario to test my conviction. Suppose there is some closed-loop AI system that can not only come with a proof of nearly any theorem at speeds which render pure human efforts impractical (solely for the purpose of determining if true/false), but can also generate new ideas/conjectures/questions which the human mathematics community considers sufficiently &quot;interesting&quot; to pursue, for some definition of interesting. It seems almost by definition that what is interesting is, tautologically, a function of what is interesting to the set of human beings, always, and therefore can never be replaced by a closed AI system.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>You should compare yourself to other people (WIP)</title>
+      <link>https://asuradev99.github.io/blog/posts/compare-yourself-to-others.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/compare-yourself-to-others.html</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
+      <category>wip</category>
+      <category>anxiety</category>
+      <category>philosophy</category>
+      <category>mit</category>
+      <description>Work in progress. Claude helped me draft and structure this post. The paragraphs are my own writing; the bullet points are notes from that drafting conversation that I still need to write up properly, and Claude made the two diagrams. 1. The desire to be the best I think it is a…</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;&lt;strong&gt;Work in progress.&lt;/strong&gt; Claude helped me draft and structure this post. The paragraphs are my own writing; the bullet points are notes from that drafting conversation that I still need to write up properly, and Claude made the two diagrams.&lt;/em&gt;&lt;/p&gt;
+
+    &lt;h2 id=&quot;the-desire-to-be-the-best&quot;&gt;1. The desire to be the best&lt;/h2&gt;
+
+    &lt;p&gt;I think it is a safe bet to say that at some point, we have all felt the desire to be the very best at something, better than others. I have felt it quite strongly &lt;em&gt;several&lt;/em&gt; times throughout my life, and still feel it today.&lt;/p&gt;
+
+    &lt;p&gt;I certainly can understand and empathize with where this desire comes from. It feels &lt;em&gt;good&lt;/em&gt; to be not just good, but better than other people at something. I remember the surge of dopamine when I would answer a question the teacher posed faster than anyone else and derived great pleasure from this, even though I didn't want to admit it to anyone else. In high school, it certainly inflated my ego when other people asked me for help on a homework problem.&lt;/p&gt;
+
+    &lt;p&gt;Conversely, it also feels &lt;em&gt;bad&lt;/em&gt; to feel stupid -- when someone else corrects a mistake you made, makes you look dumb in front of other people, or bests you in an argument or ability or competition -- even unintentionally. I know of this feeling -- there is like a strong clenching in the gut, the flush of blood to the face, and the adrenaline glands are slightly activated, a slight blurring of the senses. Our inner monkey (or at least mine) certainly does not like to be offended.&lt;/p&gt;
+
+    &lt;p&gt;But there is also a kind of sadness that lingers sometimes -- the feeling of being &lt;em&gt;worse&lt;/em&gt;, of being unable to measure up -- in terms of raw talent, skill, or work ethic. In these moments, our past achievements and efforts are washed away behind a cloud of frustration, embarrassment, and feelings of inadequacy, like there is some huge, insurmountable wall that blocked us from being where we could have been.&lt;/p&gt;
+
+    &lt;h2 id=&quot;why-we-compare&quot;&gt;2. Why do we compare ourselves to others?&lt;/h2&gt;
+
+    &lt;p&gt;Why do we compare ourselves to others? I wonder what the answer to this question is from an anthropological perspective. Maybe it was evolutionarily acceptable in some way, in our hunter-gatherer times.&lt;/p&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;Comparison is how we calibrate ourselves.&lt;/strong&gt; Festinger's social comparison theory (1954): when there's no objective yardstick for an ability, we judge it against other people. There's no absolute scale for &quot;good at physics,&quot; so comparison is part of how we know ourselves at all, not a defect.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Ego and self-worth: status is relative.&lt;/strong&gt; In primate groups, rank tracks access to food, mates, and safety, so caring about rank pays off evolutionarily. Rank is positional, so &quot;good&quot; isn't enough. That's why the craving is specifically to be &lt;em&gt;the best&lt;/em&gt;.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Dominance vs. prestige.&lt;/strong&gt; Henrich and Gil-White distinguish status gained by coercion (dominance) from status granted to people others want to learn from (prestige). The homework-help ego boost was prestige: gentler, but still about rank.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;The scale mismatch.&lt;/strong&gt; These instincts were tuned in small groups, on the order of a hundred people, where being the best was achievable and meant something. Now the same instinct runs against everyone at MIT, everyone online, and every famous physicist. It works as designed, but it's fed a population it was never calibrated for.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2 id=&quot;the-hard-truth&quot;&gt;3. The hard truth&lt;/h2&gt;
+
+    &lt;p&gt;So what's the solution? Is there any escape from these ego-laden feelings? Are these feelings reasonable?&lt;/p&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;The standard advice, &quot;don't compare yourself to others,&quot; can't really be followed. You notice who finishes the pset first, who asks the sharper question, who gets it without trying. The noticing is involuntary.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;First I want to get the hard truth out of the way: there will, most probably, always be people who are &lt;em&gt;better&lt;/em&gt; than you: smarter, faster, more charismatic, stronger, etc. There might be people who, no matter how hard you work or try, are still better, without even trying to a fraction of the degree that you did. I regularly encounter and talk with such people on a daily basis. Talent or privilege absolutely exists, and can and often does absolutely eclipse hard work.&lt;/p&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;No escape hatches.&lt;/strong&gt; The usual copes don't hold up.
+        &lt;ul&gt;
+          &lt;li&gt;&lt;em&gt;&quot;They're good at A, but I'm good at B.&quot;&lt;/em&gt; This is what the idea of multiple intelligences often gets used for. But scores across very different cognitive tests correlate positively, and a general factor explains much of that. Someone better in one domain is often better in similar ones too.&lt;/li&gt;
+          &lt;li&gt;&lt;em&gt;&quot;They're smarter, but I have more experience.&quot;&lt;/em&gt; Sometimes true, sometimes not. They may have more talent &lt;em&gt;and&lt;/em&gt; more time in, and then the gap is just a gap.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Assume the worst case.&lt;/strong&gt; Both copes depend on finding an axis where you come out ahead. Assume instead that you are better at nothing that matters here. Everything after this has to hold in that world, or it doesn't hold at all.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2 id=&quot;skill-vectors&quot;&gt;4. Skill vectors and the boundary of the unknown&lt;/h2&gt;
+
+    &lt;p&gt;However, I will argue that there is a way out. To explain this way out, I first need to set up an analogy. People's skills are like vectors in a high-dimensional space. They have a magnitude, which for the sake of this analogy you can think of as the overall &quot;magnitude&quot; of skill, but they also have a direction. And there are a practically &lt;em&gt;infinite&lt;/em&gt; number of directions one's skill vector could be pointing. However, vectors can end up pointing in very similar directions, for one reason or another.&lt;/p&gt;
+
+    &lt;p&gt;The boundary of the unknown looks like a surface in this vast ocean of a high-dimensional space. It represents the boundary between the unknown and the known, the solved and the unsolved, the explored and the unexplored. We travel in the direction of our skill vectors, eventually pushing against this boundary and ever-so-slightly expanding it in the direction of our skill vector. Sometimes, someone with a larger magnitude of skill vector will push in a similar direction to us, and do so much quicker and better than we do. And this might make us feel sad.&lt;/p&gt;
+
+    &lt;figure&gt;
+      &lt;svg viewBox=&quot;0 0 760 430&quot; role=&quot;img&quot; aria-label=&quot;Everyone pushes the frontier where their skill points&quot; style=&quot;width:100%;height:auto;display:block&quot; font-family=&quot;inherit&quot; font-size=&quot;13&quot;&gt;
+        &lt;defs&gt;
+          &lt;marker id=&quot;vec-arrow&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0 0L10 5L0 10z&quot; fill=&quot;#9aa4b2&quot;/&gt;&lt;/marker&gt;
+          &lt;marker id=&quot;vec-arrow-you&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0 0L10 5L0 10z&quot; fill=&quot;#60a5fa&quot;/&gt;&lt;/marker&gt;
+          &lt;marker id=&quot;vec-arrow-better&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;9&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;&lt;path d=&quot;M0 0L10 5L0 10z&quot; fill=&quot;#fb923c&quot;/&gt;&lt;/marker&gt;
+        &lt;/defs&gt;
+        &lt;text x=&quot;24&quot; y=&quot;28&quot; font-size=&quot;15&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Everyone pushes the frontier where their skill points&lt;/text&gt;
+        &lt;text x=&quot;24&quot; y=&quot;64&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;The unknown&lt;/text&gt;
+        &lt;circle cx=&quot;230&quot; cy=&quot;230&quot; r=&quot;130&quot; fill=&quot;#1c1f24&quot; stroke=&quot;#3f434b&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;text x=&quot;220&quot; y=&quot;160&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;The known&lt;/text&gt;
+        
+        &lt;circle cx=&quot;130.4&quot; cy=&quot;146.4&quot; r=&quot;16&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;circle cx=&quot;123.5&quot; cy=&quot;304.6&quot; r=&quot;12&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;circle cx=&quot;295&quot; cy=&quot;342.6&quot; r=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;line x1=&quot;230&quot; y1=&quot;230&quot; x2=&quot;118.2&quot; y2=&quot;136.2&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot; marker-end=&quot;url(#vec-arrow)&quot;/&gt;
+        &lt;line x1=&quot;230&quot; y1=&quot;230&quot; x2=&quot;113.7&quot; y2=&quot;311.4&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot; marker-end=&quot;url(#vec-arrow)&quot;/&gt;
+        &lt;line x1=&quot;230&quot; y1=&quot;230&quot; x2=&quot;304&quot; y2=&quot;358.2&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot; marker-end=&quot;url(#vec-arrow)&quot;/&gt;
+        &lt;text x=&quot;100.7&quot; y=&quot;128&quot; text-anchor=&quot;end&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;Others&lt;/text&gt;
+        
+        &lt;circle cx=&quot;340.2&quot; cy=&quot;161.1&quot; r=&quot;26&quot; fill=&quot;#fb923c&quot; fill-opacity=&quot;0.15&quot; stroke=&quot;#fb923c&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;line x1=&quot;230&quot; y1=&quot;230&quot; x2=&quot;362.3&quot; y2=&quot;147.3&quot; stroke=&quot;#fb923c&quot; stroke-width=&quot;2&quot; marker-end=&quot;url(#vec-arrow-better)&quot;/&gt;
+        &lt;text x=&quot;379&quot; y=&quot;129&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Someone better, similar direction&lt;/text&gt;
+        
+        &lt;circle cx=&quot;355.6&quot; cy=&quot;196.4&quot; r=&quot;14&quot; fill=&quot;#60a5fa&quot; fill-opacity=&quot;0.15&quot; stroke=&quot;#60a5fa&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;line x1=&quot;230&quot; y1=&quot;230&quot; x2=&quot;369.1&quot; y2=&quot;192.7&quot; stroke=&quot;#60a5fa&quot; stroke-width=&quot;2&quot; marker-end=&quot;url(#vec-arrow-you)&quot;/&gt;
+        &lt;text x=&quot;386&quot; y=&quot;200&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;You&lt;/text&gt;
+        
+        &lt;line x1=&quot;185.5&quot; y1=&quot;356&quot; x2=&quot;185.5&quot; y2=&quot;386&quot; stroke=&quot;#9aa4b2&quot; stroke-dasharray=&quot;3 3&quot;/&gt;
+        &lt;text x=&quot;185.5&quot; y=&quot;404&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;The frontier: the edge of the known&lt;/text&gt;
+        
+        &lt;text x=&quot;480&quot; y=&quot;250&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Arrows are people&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;268&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;Length is magnitude, angle is direction.&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;300&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Bulges are progress&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;318&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;Pushing outward expands the known.&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;350&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Better is not everywhere&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;368&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;A bigger arrow nearby pushes faster,&lt;/text&gt;
+        &lt;text x=&quot;480&quot; y=&quot;384&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;but the frontier surrounds everything.&lt;/text&gt;
+      &lt;/svg&gt;
+    &lt;/figure&gt;
+
+    &lt;p&gt;There are limits to how much we can change the magnitude of our &quot;skill&quot; vectors. Time, privilege, talent, work ethic -- these are all things which influence this magnitude but to a limited degree.&lt;/p&gt;
+
+    &lt;p&gt;But the analogy says a few more things:&lt;/p&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;Similar directions are rarer than they feel.&lt;/strong&gt; In high dimensions, two random directions are almost always nearly perpendicular. For random unit vectors in &lt;em&gt;d&lt;/em&gt; dimensions, the expected squared cosine of the angle between them is
+        \[ \mathbb{E}\left[\cos^{2}\theta\right] = \frac{1}{d} \]
+        which goes to zero as &lt;em&gt;d&lt;/em&gt; grows. Even people working on &quot;the same thing&quot; are usually pushing on different patches of the boundary, shaped by their background, tools, and taste.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;The boundary grows as we push it.&lt;/strong&gt; As the known region expands, its surface gets bigger, not smaller. For a ball of radius &lt;em&gt;r&lt;/em&gt; in &lt;em&gt;d&lt;/em&gt; dimensions, the surface area scales as
+        \[ A(r) \propto r^{\,d-1} \]
+        so the boundary grows much faster than the radius. It's only an analogy, but the point holds: every solved problem opens new questions. Progress creates frontier rather than using it up.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Direction is more in our control than magnitude.&lt;/strong&gt; Comparison is almost always a comparison of magnitudes, and it ignores direction entirely.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Vectors add.&lt;/strong&gt; Working with someone stronger can reach points neither of you would reach alone, when that's available.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;If there is one thing I have learned at MIT, it is that there are so many problems worth pursuing that the number of paths or avenues one could possibly take far outpaces the amount of talent available. Of course there are exceptions to this that I am aware of, like in very theoretical areas with a low amount of funding (string theory, particle physics, some areas of very pure math, etc.), where opportunities are more restricted. Well, actually, this may be more of an issue of funding -- perhaps if funding was more available, there would be more problems worth pursuing that could actually be pursued.&lt;/p&gt;
+
+    &lt;p&gt;What makes me sad is not that there are too many people working on interesting problems already, but that there is SO MUCH interesting problems, particularly physics ones, out there that in my lifetime I will only ever get to really engage with a tiny sliver of the vast ocean that is the sum total of our human knowledge.&lt;/p&gt;
+
+    &lt;p&gt;Even super geniuses like Terry Tao, the so-called &quot;Mozart&quot; of mathematics, cannot hope to address even a significant fraction of all problems in mathematics.&lt;/p&gt;
+
+    &lt;h2 id=&quot;stable-matching&quot;&gt;5. Stable matching: the best available person&lt;/h2&gt;
+
+    &lt;p&gt;Another example is the stable matching problem: you might not be the absolute best candidate to be working on a particular job or particular problem, but it might also be the case that the people who are better qualified (bigger skill vectors) are currently occupied with another problem better suited for them. So you, in the current moment, may still be the best person for a particular job.&lt;/p&gt;
+
+    &lt;figure&gt;
+      &lt;svg viewBox=&quot;0 0 760 412&quot; role=&quot;img&quot; aria-label=&quot;You only need to be the best available person, not the best person&quot; style=&quot;width:100%;height:auto;display:block&quot; font-family=&quot;inherit&quot; font-size=&quot;13&quot;&gt;
+        &lt;text x=&quot;24&quot; y=&quot;28&quot; font-size=&quot;15&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;You only need to be the best available person, not the best person&lt;/text&gt;
+        &lt;text x=&quot;140&quot; y=&quot;60&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;People&lt;/text&gt;
+        &lt;text x=&quot;618&quot; y=&quot;60&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;Problems worth solving&lt;/text&gt;
+        
+        &lt;line x1=&quot;240&quot; y1=&quot;110&quot; x2=&quot;500&quot; y2=&quot;90&quot; stroke=&quot;#fb923c&quot; stroke-width=&quot;2&quot;/&gt;
+        &lt;line x1=&quot;240&quot; y1=&quot;190&quot; x2=&quot;500&quot; y2=&quot;190&quot; stroke=&quot;#60a5fa&quot; stroke-width=&quot;2&quot;/&gt;
+        &lt;line x1=&quot;240&quot; y1=&quot;270&quot; x2=&quot;500&quot; y2=&quot;290&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;line x1=&quot;240&quot; y1=&quot;118&quot; x2=&quot;500&quot; y2=&quot;190&quot; stroke=&quot;#fb923c&quot; stroke-width=&quot;1.25&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+        
+        &lt;rect x=&quot;40&quot; y=&quot;86&quot; width=&quot;200&quot; height=&quot;48&quot; rx=&quot;8&quot; fill=&quot;#fb923c&quot; fill-opacity=&quot;0.15&quot; stroke=&quot;#fb923c&quot; stroke-width=&quot;2&quot;/&gt;
+        &lt;text x=&quot;140&quot; y=&quot;114&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;Someone stronger&lt;/text&gt;
+        &lt;text x=&quot;140&quot; y=&quot;152&quot; text-anchor=&quot;middle&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;better at C, but busy with A&lt;/text&gt;
+        &lt;rect x=&quot;40&quot; y=&quot;166&quot; width=&quot;200&quot; height=&quot;48&quot; rx=&quot;8&quot; fill=&quot;#60a5fa&quot; fill-opacity=&quot;0.15&quot; stroke=&quot;#60a5fa&quot; stroke-width=&quot;2&quot;/&gt;
+        &lt;text x=&quot;140&quot; y=&quot;194&quot; text-anchor=&quot;middle&quot; font-weight=&quot;600&quot; fill=&quot;#e5e7eb&quot;&gt;You&lt;/text&gt;
+        &lt;rect x=&quot;40&quot; y=&quot;246&quot; width=&quot;200&quot; height=&quot;48&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;text x=&quot;140&quot; y=&quot;274&quot; text-anchor=&quot;middle&quot; fill=&quot;#e5e7eb&quot;&gt;Someone else&lt;/text&gt;
+        
+        &lt;rect x=&quot;500&quot; y=&quot;72&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;94&quot; fill=&quot;#e5e7eb&quot;&gt;Problem A: their best fit&lt;/text&gt;
+        &lt;rect x=&quot;500&quot; y=&quot;122&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#3f434b&quot; stroke-width=&quot;1.25&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;144&quot; fill=&quot;#9aa4b2&quot;&gt;Problem B: unclaimed&lt;/text&gt;
+        &lt;rect x=&quot;500&quot; y=&quot;172&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;194&quot; fill=&quot;#e5e7eb&quot;&gt;Problem C: yours, for now&lt;/text&gt;
+        &lt;rect x=&quot;500&quot; y=&quot;222&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#3f434b&quot; stroke-width=&quot;1.25&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;244&quot; fill=&quot;#9aa4b2&quot;&gt;Problem D: unclaimed&lt;/text&gt;
+        &lt;rect x=&quot;500&quot; y=&quot;272&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#9aa4b2&quot; stroke-width=&quot;1.25&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;294&quot; fill=&quot;#e5e7eb&quot;&gt;Problem E&lt;/text&gt;
+        &lt;rect x=&quot;500&quot; y=&quot;322&quot; width=&quot;236&quot; height=&quot;36&quot; rx=&quot;8&quot; fill=&quot;none&quot; stroke=&quot;#3f434b&quot; stroke-width=&quot;1.25&quot; stroke-dasharray=&quot;4 4&quot;/&gt;
+        &lt;text x=&quot;516&quot; y=&quot;344&quot; fill=&quot;#9aa4b2&quot;&gt;Problem F: unclaimed&lt;/text&gt;
+        &lt;text x=&quot;24&quot; y=&quot;390&quot; font-size=&quot;11.5&quot; fill=&quot;#9aa4b2&quot;&gt;Dashed problems have no one working on them. There are far more of these than people.&lt;/text&gt;
+      &lt;/svg&gt;
+    &lt;/figure&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;What stability means.&lt;/strong&gt; Gale and Shapley (1962): a matching of people to problems is stable when no person and problem would both rather be with each other than with their current match. A stable matching always exists.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;What it doesn't require.&lt;/strong&gt; You don't need to be the strongest candidate for your problem, only for every stronger candidate to be matched to something they prefer. Better people can only work on a few things, and they pick what suits them.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;It survives the worst case.&lt;/strong&gt; This is comparative advantage. In Ricardo's example, Portugal makes both wine and cloth more efficiently than England, yet both gain when each specializes in what it's relatively best at. Being worse at everything doesn't make you useless; it decides where you're most useful.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Rejection is part of the algorithm.&lt;/strong&gt; Proposers work down their lists, and getting turned down a few times before matching is normal. A &quot;no&quot; is a step in the process, not a verdict.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;The matching changes.&lt;/strong&gt; People move, new problems appear, the boundary grows. The problem you're the best available person for today, and the people ranked above you, will be different in five years.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;There are so many problems that are worth pursuing, that don't have people pursuing them (e.g. D-Lab).&lt;/p&gt;
+
+    &lt;h2 id=&quot;so-compare&quot;&gt;6. So compare yourself to everyone&lt;/h2&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;&lt;strong&gt;Compare yourself to anyone and everyone.&lt;/strong&gt; You're going to anyway. But not because comparison is knowledge.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Sometimes comparisons teach you nothing.&lt;/strong&gt; Most of the time there isn't much to learn from someone who is just smarter. They might study in an objectively worse way, study much less, be less efficient or diligent, and still do much better. That's life.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;The real benefit is practice separating the truth from the noise.&lt;/strong&gt; Each comparison hands you two claims:
+        &lt;ul&gt;
+          &lt;li&gt;&lt;em&gt;The truth:&lt;/em&gt; someone may simply be better, and there's nothing you can do to change that.&lt;/li&gt;
+          &lt;li&gt;&lt;em&gt;The noise:&lt;/em&gt; so you don't belong, so your work doesn't count.&lt;/li&gt;
+          &lt;li&gt;The gut wants to collapse them, either by denying the first (&quot;they just got lucky,&quot; &quot;I'm good at something else&quot;) or by inflating the second. Every comparison is a rep at refusing both, until it becomes a habit instead of an effort.&lt;/li&gt;
+          &lt;li&gt;Someone being better can be true, and also not matter in the way you think.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Occasionally there is something to learn&lt;/strong&gt;, usually not their habits but their taste in problems, how they frame a question, or an explanation that clicks. Take it when it's there, but it isn't the reason to compare.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Real competitions are rarely final.&lt;/strong&gt; Jobs, scholarships, and lab spots exist, but specific doors closing doesn't close the path. One lab's rejection doesn't stop me from doing physics.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Weigh the evidence honestly.&lt;/strong&gt; One rejection is noise. A long, consistent pattern is information, but even then the question is &quot;what should I adjust?&quot;, not &quot;should I quit?&quot; The bar for &quot;this area isn't for me&quot; should be very high, like being rejected from the vast majority of opportunities every time.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Two signals that actually matter:&lt;/strong&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;em&gt;External:&lt;/em&gt; let the world tell me no, instead of my own internal anxiety saying it in advance.&lt;/li&gt;
+          &lt;li&gt;&lt;em&gt;Internal:&lt;/em&gt; whether the joy is still there. That doesn't need anyone else's verdict.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;I will keep pursuing the things I am interested in, not because I will be the greatest at it, but because I derive the most joy from it.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h2 id=&quot;more-ocean-than-swimmers&quot;&gt;7. More ocean than swimmers&lt;/h2&gt;
+
+    &lt;ul&gt;
+      &lt;li&gt;This is easy to believe at 5 a.m. right after the idea. It'll be harder the next time someone clearly outshines me on something I care about, and it might sting anyway. That doesn't mean the reasoning failed, just that I care.&lt;/li&gt;
+      &lt;li&gt;The pocket version:
+        &lt;ol&gt;
+          &lt;li&gt;Someone may simply be better. That's true, and it doesn't mean what my gut says.&lt;/li&gt;
+          &lt;li&gt;Learn from them when there's something to learn, but don't count on it.&lt;/li&gt;
+          &lt;li&gt;Doors close; paths rarely do.&lt;/li&gt;
+          &lt;li&gt;A pattern means adjust, not quit.&lt;/li&gt;
+          &lt;li&gt;I don't need to be the best person, only the best available one.&lt;/li&gt;
+          &lt;li&gt;Do it for the joy, not to be the greatest.&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/li&gt;
+      &lt;li&gt;I'll never be the best at all of it, and neither will anyone else, including the people I compare myself to. But there is far more ocean than there are swimmers.&lt;/li&gt;
+    &lt;/ul&gt;</content:encoded>
+    </item>
+    <item>
+      <title>5 Hard Truths</title>
+      <link>https://asuradev99.github.io/blog/posts/5-hard-truths.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/5-hard-truths.html</guid>
+      <pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
+      <category>important</category>
+      <category>anxiety</category>
+      <description>Someone, or something, will always be better, by whatever definition of &quot;better&quot; you pick. That now includes AI, which will most likely be able to do the research I want to do better than I could. And I will always be placed on some scale, whether grades, papers, or citations,…</description>
+      <content:encoded>&lt;ol&gt;
+      &lt;li&gt;&lt;strong&gt;Someone, or something, will always be better, by whatever definition of &quot;better&quot; you pick.&lt;/strong&gt; That now includes AI, which will most likely be able to do the research I want to do better than I could. And I will always be placed on some scale, whether grades, papers, or citations, and compared directly to others, and where I land will affect my social standing. It's exceedingly likely I'll never be at the top of that scale, and there will be people I know personally who rank higher than me, no matter how hard I try. I'll most likely be average among physicists, because most people are average among their peers.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Being better doesn't guarantee recognition or impact.&lt;/strong&gt; Fame and popularity depend heavily on luck and timing, on what's hot at the moment, and don't reflect the actual nature of research. And there is no guarantee anything I do will have any impact on the world, social or practical. A big part of why I love physics is that it can tangibly improve people's lives, but especially in computational and theoretical physics, nothing guarantees my work will ever matter beyond itself.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Achievement won't cure the anxiety.&lt;/strong&gt;
+        &lt;ul&gt;
+          &lt;li&gt;The step-function fantasy isn't real: there's no time t where, once I've achieved enough, the anxiety suddenly switches off and I'm finally happy.&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;I can't learn everything.&lt;/strong&gt; There will always be more to learn than I have time for, and that's true for everyone.&lt;/li&gt;
+      &lt;li&gt;&lt;strong&gt;Time spent worrying is time not spent learning, and it never comes back.&lt;/strong&gt; The anxiety itself costs me far more than the thing it's warning me about.&lt;/li&gt;
+    &lt;/ol&gt;</content:encoded>
+    </item>
+    <item>
+      <title>There is nothing crazy about giving up free will</title>
+      <link>https://asuradev99.github.io/blog/posts/nothing-crazy-giving-up-free-will.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/nothing-crazy-giving-up-free-will.html</guid>
+      <pubDate>Sun, 06 Sep 2026 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>philosophy</category>
+      <description>Let's think for a moment about what the world would be like if we believed in determinism and didn't believe in both free will and moral responsibility. Instead of rigorously defining free will, I want to instead capture the essence of how we intuitively use concepts like free…</description>
+      <content:encoded>&lt;p&gt;Let&amp;#39;s think for a moment about what the world would be like if we believed in determinism and didn&amp;#39;t believe in both free will and moral responsibility. Instead of rigorously defining free will, I want to instead capture the essence of how we intuitively use concepts like free will and moral responsibility in the first place. So I will be deliberately wishy-washy on what is meant by &amp;quot;could do otherwise&amp;quot;. I will only stipulate that free will is synonymous with this intuition about &amp;quot;could do otherwise&amp;quot;.&lt;/p&gt;
+    &lt;p&gt;Free will is used to make sense of the choices we make on a daily basis. For example, you might believe that you freely chose between whether to have A or B for breakfast, and that had you had A for breakfast, you could have had B for breakfast.&lt;/p&gt;
+    &lt;p&gt;However, suppose for a moment that you instead believe that, given the exact state of the world and the laws of nature, you could not have done anything other than eat A for breakfast this morning. Is there anything seriously concerning about holding that belief? I do not think so. The fact that you could not have eaten B or anything else even though you considered those alternatives need not be relevant to what you will eat in the future, even if the world is deterministic. Unless you possess something like an infallible oracle telling you that you will eat A for every breakfast to come, you remain uncertain about your future actions. You therefore still have reason to deliberate, consider alternatives, and respond to new information. The representation of your situation as a choice between A and B can remain entirely useful without requiring that both outcomes be genuinely possible given the actual past and laws of nature. It can function as an epistemic model: a way of representing your uncertainty about what you will do. In this respect it resembles prediction in other deterministic systems, such as weather forecasting, where several outcomes may reasonably be considered even if only one will actually occur.&lt;/p&gt;
+    &lt;p&gt;Of course, differently from weather prediction, deliberation is more than mere prediction. Your consideration of A and B, your preferences, and your reasons may themselves be among the causes that determine what you eventually eat. But this is entirely compatible with a deterministic world as well: our thoughts, regardless of how &amp;quot;freely willed&amp;quot; they are, have a causal impact on the future. This is no different from a very complex black box algorithm, initially identifying two possible solutions to a given problem, deciding between which of the two to select given more information. To believe otherwise, that the same future will occur regardless of what we decide, is to commit the fallacy of mistaking determinism for fatalism. So giving up the belief that you could have done otherwise need not require giving up deliberation, choice-talk, or practical agency.&lt;/p&gt;
+    &lt;p&gt;It is important to emphasize that our everyday model of the choices we are &amp;quot;open&amp;quot; to make is entirely heuristic, and a function of what we know. It is in no way a universal guarantee of a particular set of actions, abilities, or outcomes. We may end up doing something else entirely than the set of options we devised. It is therefore not a good standard to assign moral responsibility.&lt;/p&gt;
+    &lt;p&gt;Let&amp;#39;s also take guilt and regret as an example. We often feel deep frustration, sadness, more specifically guilt/regret over things that we have done in the past. A large part of this, intuitively speaking, is that we think we could have done otherwise: at that particular time of decision, there was some other option available to us, that we &lt;em&gt;very well could have done&lt;/em&gt;, but we didn&amp;#39;t. We have an intuitive understanding of situations where we could not have done otherwise, eg. accidents or forced behavior, from ones where we have some form of &amp;quot;genuine agency&amp;quot;.&lt;/p&gt;
+    &lt;p&gt;But let&amp;#39;s suppose we drop this distinction. Let&amp;#39;s suppose that, no matter what we did, we couldn&amp;#39;t have done otherwise and were not morally responsible for it. Let&amp;#39;s start with a simple everyday example: suppose I wronged a friend. Let&amp;#39;s now list some of the intuitions we have about what kind of feelings we expect people to have when they violate some social norm.&lt;/p&gt;
+    &lt;div class=&quot;callout&quot;&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Guilt:&lt;/strong&gt; a negative feeling that comes when there is acknowledgement that you have done something wrong.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Shame:&lt;/strong&gt; feeling of embarrassment that you did something wrong.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Regret:&lt;/strong&gt; wishing that, at the time of the action, you had actually done something else.&lt;/li&gt;
+        &lt;li style=&quot;margin-bottom:0;&quot;&gt;Additionally, a willingness to right the wrong somehow / prevent it from happening again in the future.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/div&gt;
+    &lt;p&gt;But it is entirely possible to have all of the feelings above, except regret, and still recover most of our intuitions about blame. Recognizing the significance of the harm one caused does not necessarily require wishing that, at that exact past moment, one had done something else. I can acknowledge that what I did was wrong, feel shame or guilt about having caused harm, care deeply about the person I harmed, and want to repair the damage or change my future behavior, while nevertheless believing that, given the exact circumstances at the time, I could not actually have acted otherwise.&lt;/p&gt;
+    &lt;p&gt;Of course, I do think that not believing in free will requires that we change our conception of when to apply guilt and shame, which are nothing more than behavioral tools. But unlike regret, I still think there exist certain cases where these behavioral tools may be appropriate, whereas in no situation do I think regret is appropriate, because we are assuming it is impossible to have done otherwise.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>God and the Unity of All Things</title>
+      <link>https://asuradev99.github.io/blog/posts/new-post.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/new-post.html</guid>
+      <pubDate>Mon, 23 Feb 2026 12:00:00 GMT</pubDate>
+      <category>philosophy</category>
+      <category>religion</category>
+      <description>I don't believe in God. Most of the time, I am something between agnostic and atheistic, with a naturalistic worldview. My reasoning goes as follows: there is not sufficient evidence to show that God (from any of the various major religions I am familiar with) actually exists,…</description>
+      <content:encoded>&lt;p&gt;I don&amp;#39;t believe in God. &lt;/p&gt;
+&lt;p&gt;Most of the time, I am something between agnostic and atheistic, with a naturalistic worldview. My reasoning goes as follows: there is not sufficient evidence to show that God (from any of the various major religions I am familiar with) actually exists, and many aspects of these proposed Gods are simply inherently untestable -- there will never be sufficient evidence. Additionally, I will only believe in something if I think there is sufficient evidence that it is true. Therefore, I do not believe in God. &lt;/p&gt;
+&lt;p&gt;However, I can relate to what I think are many of the main desirable aspects of religion. Long ago, our ancestors tried to make sense of a harsh and turbulent world, full of violent storms, freezing winters, ferocious predators, vengeful enemies, harrowing terrain, and deadly diseases. To cope with these uncertainties of life, our ancestors formed belief in higher powers as a means of social cohesion, humanizing the unkown, and enforcing morals. &lt;/p&gt;
+&lt;p&gt;Today, I think religion stems a little bit less from the desire for protection against the natural world, and is more related to being a part of a community. Religion makes the bond between families, friends, neighbors, etc. stronger -- a shield against the outside world. &lt;/p&gt;
+&lt;p&gt;And besides these aspects, I also think religion had something to do with our awe of the  world. The world is not simply dangerous; it&amp;#39;s different, teeming with strange, bizarre, and beautiful creatures, scenery, and situations which we hadn&amp;#39;t encountered before. Giving religion credit for these vast variety of experiences makes us feel a little bit more in control of, or at least comfortable with, them. &lt;/p&gt;
+&lt;p&gt;This brings me to the one exception to my atheistic/agnostic beliefs. Sometimes, when my mind wanders away from the present reality, I sometimes find myself daydreaming of a kind of natural  pantheism, similar to Spinoza&amp;#39;s God &lt;a href=&quot;https://en.wikipedia.org/wiki/Baruch_Spinoza#Pantheism&quot;&gt;https://en.wikipedia.org/wiki/Baruch_Spinoza#Pantheism&lt;/a&gt;. Sometimes, when I look at a beautiful vista on a hike, or a serene river, or a sky full of stars, or even a particularly beautiful equation that comes up in my studies, I am filled with a great sense of awe for the world. Sometimes, very briefly, I am filled with awe for even the most mundane unnatural of things -- a simple pencil, for example, is made of materials and elements from all across the world, including a material, graphene, a two-dimensional material which is revolutionizing physics as we speak. The computer that I am typing this blog entry on is made of &lt;em&gt;billions&lt;/em&gt; of tiny little devices which can somehow harness the power of light and electricity to create incredibly complex virtual patterns to appear on a screen, that can communicate with other such devices, nearly instantaneously, thousands of kilometers away invisibly, through electromagnetic waves. Even though we are used to these mundane items, if that is not a little bit awe-inspiring, I don&amp;#39;t know what is. And not so dissimilar is us, with our human body, containing billions (trillions?) of cells, neurons, molecules, etc that are somehow simultaneously coordinating their electrical signals in such a way that makes us who we are and do what we do. &lt;/p&gt;
+&lt;p&gt;There are countless examples of facts like this that inspire me about the world. Sometimes, I cannot help but feel a sense that there is something far greater, vaster than I will every know in the universe -- a great cosmic web of mechanisms that is playing out everywhere like a grand play for all to see. In short, sometimes I cannot help but feel there is a God. &lt;/p&gt;
+&lt;p&gt;But this God is not a personal one. It is mindless, reasonless, emotionless, purposeless, amoral (at least, doesn&amp;#39;t have one that I will ever know), feelingless -- completely devoid of anthropocentric notions. But the best part, perhaps the most important part about it is that &lt;em&gt;I&lt;/em&gt; am it. Well, to be precise, I am a little part of God, just as everyone and everything is. The computer that sits on my desk is God. The electrons in my brain are God. In terms of anthropocentric concepts, it&amp;#39;s the other way around: reason, morals, purpose, etc. are all a part of God. God is not enacting it&amp;#39;s will over the universe and us -- God &lt;em&gt;is&lt;/em&gt; the universe, which we are a little part of. &lt;/p&gt;
+&lt;p&gt;Absolutely everything, from the most dead, inanimate object you can think of to the most intelligent, alive being you can possible fathom, is connected in that it is God. Nothing is exempt; there is no mind that transcends physical reality -- no dualism; no hidden underlying layer of consciousness (Brahman); no overarching force of order (Tao). There is only the great, vast, universe. There is only &lt;em&gt;us&lt;/em&gt;. &lt;/p&gt;
+&lt;p&gt;I really want to emphasize this point. When I say &lt;em&gt;us&lt;/em&gt;, I don&amp;#39;t just mean us human beings. We like to put ourselves in a category above everything else. We are living, conscious, rational beings, possessing of things like a mind, a soul, or qualia, we like to say. We are capable of complex, nuanced thought, and somehow this elevates us to a metphysical position which transcends even that of material reality. But in doing so, we lose track of where we come from. I might agree with have certain special capabilities, but this in no means we are somehow outside the more basic or fundamental forces that govern everything. We are simply rearrangements of the same components that everything else is made out of -- protons, neutrons, electrons, atoms, molecules, etc. &lt;/p&gt;
+&lt;p&gt;I think this is incredibly beautiful. Fundamentally, I am made of the same stuff as a rock. And yet, from this simplicity emerges a vast array of emergent complexity. Different chemicals, materials, different organisms, different you and me. As the physicist Philip Anderson coined, &amp;quot;More is different&amp;quot;.  In one view, I can zoom in and focus on all the incredibly intricate, special ways we are different. And in another, I when I zoom out, I only see one, unified thing, tangled together in a nest of cause and effect. Ultimately, there is no boundary between the self and the other, the inner and external world, us and the universe. It is all the same thing. Perhaps it is fitting to call this thing God. &lt;/p&gt;
+&lt;p&gt;But why do I use the word &amp;quot;God&amp;quot; when evidently this God is very much unlike the more conventional Gods of today&amp;#39;s religions? I don&amp;#39;t really know for sure. I do think that despite disagreeing with most religions as to the precise nature of a God, if it were to exist, I do share the very same sense of awe, wonder, reverence, respect that the religious speak of when talking about God. Ultimately, it&amp;#39;s this deep emotion that sometimes, late at night, makes me feel just a little (ok, maybe more than a little) pantheistic.&lt;/p&gt;
+&lt;p&gt;Maybe I do believe in &lt;em&gt;a&lt;/em&gt; God.  &lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Introduction to My Thoughts on Free Will</title>
+      <link>https://asuradev99.github.io/blog/posts/free_will_introduction.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/free_will_introduction.html</guid>
+      <pubDate>Sun, 15 Feb 2026 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>philosophy</category>
+      <description>Introduction to My Thoughts on Free Will Everyday, we make choices. Not just any choices, but often conscious, deliberate, ones. Ones where we can feel ourselves choosing between several alternatives. What to wear, what to eat, what to buy, where to go, etc. Sometimes, we make…</description>
+      <content:encoded>&lt;h1&gt;Introduction to My Thoughts on Free Will&lt;/h1&gt;
+    
+    &lt;p&gt;Everyday, we make choices. Not just any choices, but often conscious, deliberate, ones. Ones where we can &lt;em&gt;feel&lt;/em&gt; ourselves &lt;em&gt;choosing&lt;/em&gt; between several alternatives. What to wear, what to eat, what to buy, where to go, etc. Sometimes, we make good decisions, decisions that we are proud of or other people are proud of, and sometimes we make bad decisions that we are ashamed of. Sometimes, the decisions of others angers us greatly, to the point where we &lt;em&gt;blame&lt;/em&gt; them as &lt;em&gt;morally responsible&lt;/em&gt; for their actions, because they &amp;quot;could have done otherwise&amp;quot;. Since the dawn of storytelling itself, our songs and works of fiction sing of the great deeds of heroes who chose good and the wicked ones villains who chose evil. As a society, we change the trajectory of people&amp;#39;s entire lives through the judgement of how much their action was attributed to their own conscious, deliberate, &lt;em&gt;free&lt;/em&gt; thought, through the informal mechanisms of social praise and blame, as well as the formal mechanisms of the justice system. It is often said that we are defined by the choices we make.&lt;/p&gt;
+&lt;p&gt;What does it all mean? What does it mean to choose? Why do we choose the things we do? To what extent are our choices &amp;quot;free&amp;quot;, and what are they free from? And what broader implications do our choices have, on the way that we live, judge, blame, and in general organize our governing principles around?&lt;/p&gt;
+&lt;p&gt;These questions are at the heart of the problem of free will. &lt;/p&gt;
+&lt;p&gt;In my experience, when most people hear about the problem of &amp;quot;free will&amp;quot;, their attitude is one of disinterest -- it&amp;#39;s just another one of those seemingly obvious but apparently nontrivial conundrums that only matters to armchair philosophers with too much time on their hands. Most people, probably already know their own answer to the question: of course they have it! Of course we have free will, it&amp;#39;s obvious. We make &amp;quot;free&amp;quot; choices much of(but not necessarily all of) the time, for some definition of free will. Additionally, not only do we make free choices, we are also responsible for them, deserving of blame and praise. I can partially relate to the underlying  sentiment. In general, I am not very interested in the problems that philosophers are interested in. Personally,  I think that most philosophical problems fail to capture the nuance of real life or entail any practical or useful implications for the way we should go about our lives -- we can afford to not care or hold an opinion about many of these problems with no serious consequence. &lt;/p&gt;
+&lt;p&gt;I would like to argue, however, in the following blog posts, that the same cannot be said of free will. The question of free will is not just a philosophical question; it is a question which is relevant to anyone whose choices (or the choices of others) matter to them. It is relevant to scientists, politicians, sociologists, criminal workers, activisists, etc. and most importantly -- you. &lt;/p&gt;
+&lt;p&gt;I would also like to argue that the question of whether our decisions are freely-willed is not so simple as we think. In fact, I think that the dominant view of free will -- that it exists, is completely, utterly, totally, wrong. That every single decision we do -- from choosing what to eat for breakfast to choosing to murder someone in cold blood -- is completely, utterly, totally, without free will. Also, not only is free will not the case, we are also better off as a society &lt;em&gt;not&lt;/em&gt; believing in it. This may be a very contrarian, or outlandish, or extreme take -- but in the following blog posts, I hope to, at the very least, make you understand (but not necessarily agree with) why &lt;em&gt;I&lt;/em&gt; believe what I do. &lt;/p&gt;
+&lt;p&gt;The question of free will has plagued me for many years. I have always been skeptical of the concept of free will, even before I started to study physics or think about the problem of free will deeply; but I didn&amp;#39;t fully take seriously the consequences of not having free will. Recently, I have spent many nearly sleepless nights thinking about this issue, wondering if I am crazy insane or the whole world (at least, the vast majority of it) is wrong in their understanding of human nature. I have not met a single person who thinks the same way about this issue as I do -- the vast majority of society tells me that I am completely wrong on this topic. So, in writing these posts, if I am wrong, at least hopefully I will come to understand &lt;em&gt;exactly&lt;/em&gt; why I am wrong by enumerating in detail all of my thoughts and arguments. &lt;/p&gt;
+&lt;p&gt;Here, I will also include a summary of the main points of my argument, which I will elaborate on in future posts. They are the following: &lt;/p&gt;
+&lt;div class=&quot;callout&quot;&gt;
+  &lt;h2 id=&quot;thesis-we-should-not-believe-in-free-will&quot;&gt;Thesis: We should not believe in free will&lt;/h2&gt;
+  &lt;p&gt;&lt;strong&gt;&lt;em&gt;0.&lt;/em&gt; Framing of the debate: both sides (free will exists/is useful, versus free will doesn&amp;#39;t exist/is not useful) must provide evidence, both positive (directly supports their own claim) and negative (disproves arguments from the other side), for their position. Neither side has the total burden of proof.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. There is not sufficient empirical nor philosophical evidence to establish that libertarian free will exists, and there is a great deal of evidence supporting the idea that it doesn&amp;#39;t. Therefore, we should not believe in LFW, and we should believe that the world is fundamentally deterministic, with perhaps a bit of indeterministic randomness. &lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2. Forms of compatibilist free will (CFW) are incompatible with moral responsibility, therefore, we should not use it when making moral judgements, and thus it is generally not a useful framework for thinking about human behavior.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3. In place of LFW and CFW, adopting a determinist mindset about human nature and the ethics of moral responsibility does not necessarily lead to various existential crises, such as fatalism, nihilism, or collapse of the ethics or society.&lt;/strong&gt;&lt;/p&gt;
+&lt;p style=&quot;margin-bottom:0;&quot;&gt;&lt;strong&gt;4. Embracing a deterministic mindset about human nature and will lead to a better, more compassionate, and more equitable society; therefore, we should not purposely hide this mindset (illusionism). &lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Academic Interests Mindmap</title>
+      <link>https://asuradev99.github.io/blog/posts/academic_interests.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/academic_interests.html</guid>
+      <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+      <category>cmp</category>
+      <category>matsci</category>
+      <category>energy</category>
+      <category>academics</category>
+      <category>mindmap</category>
+      <category>philosophy</category>
+      <description>View the interactive version on the blog</description>
+      <content:encoded>&lt;p&gt;&lt;a href=&quot;https://asuradev99.github.io/blog/posts/academic_interests.html&quot;&gt;View the interactive version on the blog&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Coherent and Incoherent Causes</title>
+      <link>https://asuradev99.github.io/blog/posts/coherent-incoherent.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/coherent-incoherent.html</guid>
+      <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>philosophy</category>
+      <description>I've been thinking about free will again and had a (in my opinoin) important distinction: between incoherent and coherent causes. The overall structure of my argument and how it applies to this distinction is as follows: I claim that q-determinism says every event you could…</description>
+      <content:encoded>&lt;p&gt;I've been thinking about free will again and had a (in my opinoin) important distinction: between incoherent and coherent causes. The overall structure of my argument and how it applies to this distinction is as follows: I claim that q-determinism says every event you could possibly think of has a q-determnistic cause. But that cause need not be _coherent_, or easily interpretable by humans. For instance, it could simply be that the reason you acted the way you did was because a cosmic ray hit your brain in just the right way to have a domino effect to alighn the chemical gradients in the neuron in your brain to precisely fire in just the right way .... .you get the idea. There is no way for us to interpret this as part of a larger pattern, i.e. &quot;cosmic rays cause hallucinations&quot; or something like that -- it was a purely one-off event, effectively random for our purposes. Also it's important to note that all events are at least incoherent, because if you zoomed in with a microscope on what was happening at the level eof atoms/particles/etc, for any action, you would always find something (to the best of our current ability) that is completely incoherent.&lt;/p&gt;
+    &lt;p&gt;I think there is often the misconception that determinism, by itself, needs to provide coherent causes for everything. I.e, there is a grand lookup table that says, you did X? well, you must have had this particular gene or this particular environmental influence or that particular atom bumped into this molecular that directly lead to you doing this behavior. Obviously such a table is impossible to construct, and that's why there is very common argument that involves providing a counterexample to these kind of rules, for ex: &quot;not all abusers are abused&quot;.&lt;/p&gt;
+    &lt;p&gt;I think it is at first glance a fair criticism that determinism lacks explanatory power. To be clear, I don't think determinism will ever have the kind of explanatory power to provide such a lookup table. But for me, the point of determinism is not the explanatory power at a high level, but rigid constaints it sets at the lower levels of molecules and atoms and quantum wavefunctions. Most people accept that, at the most fundamental level, we still obey the same laws of physics. Indeed, q-determinism says, that at this level, everything could only do what it had to do and not otherwise (modulo quantum randomness). Thus, the lower-level physics constrains higher-level systems: if a system as a whole can do otherwise, then surely at least one of it's lower-level components can do otherwise (in order to allow the higher-level system to do otherwise), which lead to a contradiction with the microscopic laws of physics. Therefore by reduction ad absurdum the higher-level system cannot metaphysically do otherwise either -- a complete explanation of the higher-level system is not necessary.&lt;/p&gt;
+    &lt;p&gt;Ok, but now we are left in a world where one-off events like cosmic particles can spontaneously cause hallucinations or butterflies can cause tsunamies, right? Why try and predict anything at all? Determinism doesn't prevent us from living in a universe where everything is incoherent, i.e. imagine we are inside a giant gas, with indistinguisable particles zooming around and bouncing off each other in every which way - we have no idea how to explain the trajectory of an individual gas particle without resorting to simulating the entire system. Why try and change our behavior when everything is completely chaotic and random? Well, here is where the lookup table we have already constructed, ala Robert Sapolsky, comes in. While we may not be able to explain or predict every scenario, neuroscience, biology, and psychology, sociology, etc. are not completely useless, and they have identified useful higher-level societal or behavioral patterns which are not just one-off occurrences. Indeed, nature providing us with these imperfect but nonetheless useful higher-level trends is the whole reason why science is possible and useful in the first place.&lt;/p&gt;
+    &lt;p&gt;So, in summary, while determinism will never have perfect explanatory power, what it does provide is the constraint upon higher-level systems such that they cannot do otherwise -- i.e., everything has at least an incoherent deterministic cause. Combine with this the plethora of evidence that our universe does reveal coherent causes to phenomena, and we as a society have enough of a reason to approach actions/events which we don't immediately understand the cause of with an attitude not of &quot;well, it must have happened by choice&quot; but rather &quot;could there be some deeper coherent cause which helps explain this situation&quot;.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Free Will Mindmap</title>
+      <link>https://asuradev99.github.io/blog/posts/free_will_mindmap.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/free_will_mindmap.html</guid>
+      <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>mindmap</category>
+      <category>philosophy</category>
+      <description>View the interactive version on the blog</description>
+      <content:encoded>&lt;p&gt;&lt;a href=&quot;https://asuradev99.github.io/blog/posts/free_will_mindmap.html&quot;&gt;View the interactive version on the blog&lt;/a&gt;&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>https://asuradev99.github.io/blog/posts/Hello-World.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/Hello-World.html</guid>
+      <pubDate>Wed, 13 Aug 2025 12:00:00 GMT</pubDate>
+      <description>Hello World Welcome to your decluttered post. Inline math: $e^{i\pi}+1=0$. Display math: $$\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}$$ That’s it—no boilerplate around the content!</description>
+      <content:encoded>&lt;h1&gt;Hello World&lt;/h1&gt;
+    
+
+    &lt;p&gt;Welcome to your decluttered post. Inline math: $e^{i\pi}+1=0$.&lt;/p&gt;
+    &lt;p&gt;Display math:&lt;/p&gt;
+    $$\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}$$
+
+    &lt;p&gt;That’s it—no boilerplate around the content!&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>What Free Will Means to Me</title>
+      <link>https://asuradev99.github.io/blog/posts/what-free-will-means-to-me.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/what-free-will-means-to-me.html</guid>
+      <pubDate>Sat, 15 Jun 2024 12:00:00 GMT</pubDate>
+      <category>free will</category>
+      <category>philosophy</category>
+      <description>I have spent much time trying to argue and debate that my position about free will is correct. But here I will try to elaborate, using more flowery prose, what the personal, emotional meaning of a lack of free will means to me. I hope to capture not necessarily the intellectual…</description>
+      <content:encoded>&lt;p&gt;I have spent much time trying to &lt;em&gt;argue&lt;/em&gt; and debate that my position about free will is correct. But here I will try to elaborate, using more flowery prose, what the personal, emotional meaning of a lack of free will means to me. I hope to capture not necessarily the intellectual but the emotional reasons this issue has latched onto me as an itch in the back of my mind for many years and made me question my sanity, and why I believe, deep down, in my heart, that this issue is an important issue that people should care about.&lt;/p&gt;
+    &lt;p&gt;I have always had trouble understanding people, including myself. People would say things, others would react, get happy, get sad, get angry, get jealous, etc. People would get outraged, hold strong opinions over the actions of movie and TV characters. At a broader level, people would get outraged or excited at something someone in the news would say. What did it all mean? Every new situation was a new &quot;rule&quot; that I had to learn an internalize, and I am still developing such a lookup table. Parsing human behavior has always been something that does not come naturally to me, and is something that I have to use my conscious brain to deliberate about.&lt;/p&gt;
+    &lt;p&gt;I think I understand where the emotional reaction to determinism comes from.  There are certainly many aspects of our world that are very consistently fatalistic: some aspects of our genetics, such as our natural appearance or height. At times, some aspects of the society in which we live can feel incredibly fatalistic; undending economic impoverishmnet, political stagnation, constant war, violence, greed, etc. On a larger timescale, simply the fact that we will all die and turn to dust eventually, our galaxy will slowly become more and more isolate from other galaxies, stars will collapse into black holes. When we think about the vastness of the universe and our place in it, we seem trivial; inconsequential; a speck of dust floating through the endless abyss, that will someday be devoured by slightly larger pieces of dust. Similarly, when we look at ourselves in the face of so-called determinism, we are reminded of our finitude and our constraints. We liken ourselves to a bunch of leaves fluttering helplessly through the wind, unable to to change its course or direction, a slave to the whims of nature. We are but a single cog in the machine that is society, trapped between the ginormous unyielding gears of fate. In the face of this stark realization our trials and tribulations, our suffering and our joy seems meaningless. How can we possibly make a difference?&lt;/p&gt;
+    &lt;p&gt;But what we do not see -- the crucial difference between determinism and fatalism -- is that we also a little piece of the abyss. We are also the wind that blows the leaves, the sky that holds the wind, and the earth that collects the leaves when they fall to the ground. We are a little part of what we call the universe. A better analogy is that we are like a tree in a forest, something that affects and is affected by the surrounding environment, in a tangle nest of roots of cause and effect. What we do &lt;em&gt;matters&lt;/em&gt;, even if it does not originate solely from ourselves.&lt;/p&gt;
+    &lt;p&gt;There is no permanent, unchanging &quot;I&quot;, that is separate from the rest of the world. When we die, we live on through the actions and words of others, and I don't just mean this metaphorically. there is no set boundary between the self and the other. There is no boundary between inner and external world. There is no discrete transition between the living and nonliving. Ultimately both is simply one continuous substrate that is the universe. What does this mean? Perhaps we are not necessarily merely our mind and our physical bodies, but the sum total of the impact that we've had on the universe -- &quot;we&quot; are also the physical influence that we've had on others, on society, on the world -- perhaps &quot;we&quot; (not just our physical bodies) &quot;live&quot; (for some definition of live) on, through the sum total of our legacy, long beyond the tiny sliver of time that we are mortally, consciously/biologically alive. We are not merely isolated individuals but memes, ideas, thoughts, that are propagating through all of society.&lt;/p&gt;
+    &lt;p&gt;So if we are to be merely a drop in the endless sea, a flicker in the eternal night or a shout into the storm, I say we go out with a bang. I say that we use the tiny sliver of time we have here in this universe to make other people's lives a little bit better.&lt;/p&gt;
+    &lt;p&gt;In terms of morals, I think that free will has made me a more compassionate person. When thinking about human behavior and morality, the question is no longer one of &quot;judgement, but one of understanding. Free will has never made sense to me as a coherent concept, ever since I learned about the issue in high school. But it is not until recently that I have truly begun to take to heart the implications of not having free will. It has made me try to empathize with everyone, no matter who they are or where they come from, to try and deeply understand where they are coming from and what there perspective is, as well as try to examine the environmental or sociological influences that may have had a hand in shaping it.&lt;/p&gt;
+    &lt;p&gt;I admit that I have very judgemental tendencies. My mind often make quicks judgements things like; wow, this is stupid, inefficient, weak, ugly, gross, wrong -- sometimes rightly, but most of the time wrongly. Now, I have learned to separate the judging from the person whose mind is doing the judgeing. Instead of me being the judgemental person, I observe my mind being judgemental. Ancient evolutionary forces beyond my control have shaped my brain to make quick split-second judgements about people, ideas, and events to save energy -- an ability very helpful, had I been an early hunter-gatherer proto-human. But this is no longer the case, and many of these instincts are now irrelevant or harmful. So when these feelings arise, I try to separate myself from the thought/feeling; I am observing, not feeling. Then I let the feeling pass, take a deep breath, and move on.&lt;/p&gt;
+    &lt;p&gt;It has made me more interested in the lives of other people and the reasons why they do what they do -- that ultimately we are not isolated individuals but a connecte, collective, cohesive web of interacting systems. It has made me think twice before trying to hurt or seek retribution someone for something that they had potentially little ability to control. I think there is much we can learn about the human condition and ou society at large from even from the most violent of murderers.&lt;/p&gt;
+    &lt;p&gt;And free will has made me realize that I am not the center of the universe. My past successes and failures alike have been the result of factors which I had little to no control over. I had no control over the fact that I was born into a relatively well off family of academics and thus had a privileged upbringing, which very significantly impacted the achievements I have accomplished today -- it was entirely a matter of luck. I also should not dwell upon my past failures -- my failure to be a socially competent person, my failure to fit in with other people (neurodivergence), my failure to grow up in the same way or at the same rate that other people do. All that matters is the future.&lt;/p&gt;
+    &lt;p&gt;It is humbling, but also freeing, to acknowledge that at some fundamental level I am the same as everyone else: we are all children of the stars, agglomerations of buzzing, vibrating, swirling, aggregating and repelling atoms that coalesce to form complex systems that think and breathe. We are no more and no less than biochemical automatons, stumbling through the muck, who dared to look up to the heavens and down within ourselves to try to make sense of that which we call life, our place in the cosmos, and that which we call the &quot;I&quot;. Some might find this notion reductionist, ugly, terrifying -- the idea that we are nothing but the sum of our environment, our genetics, and the laws of physics. But I think it is beautiful -- that from the strange but also suprisingly simple quantum soup of reality, which cares little for our mortal whims, emerges beings, organisms, life, the sensation of consciousness, love, hate, war, peace, civilization, all on a tiny blue speck (to shameless steal Carl Sagan's phrasing) of dust floating in the vast cosmic void that is the universe. Note that having no free will does not erase the lived reality of the phenomena that I described -- it simply says that they are ultimately the result of something other than solely ourself. To me this is infinitely more beautiful than the notion of trying to &quot;graft&quot; consciousness or free will or some anthropocentric God into the fabric of reality, to impose it upon or above nature. This -- how the human world emerges from the inhuman world of physics -- is the great mystery of my life, of the world, and one which I will pursue for the rest of my life.&lt;/p&gt;
+    &lt;p&gt;We are neither inherently good nor evil, innocent or guilty, selfish nor selfless. Instead, human nature is quite malleable, able to adapt to and reflect the environment, genetics, and social norms that shaped it. If there is one thing that I have learned by talking to other people, it is this: Everyone has their own internal universe -- a microcosm full of thoughts, dreams, aspirations, emotions, and subliminal inclinations, the likes of which cannot be categorized into simplistic moral categories. We will never fully see and the origin of which we will never fully understand. What we can percieve is only see the specks of light that creep through in one's actions and words. Indeed, we don't even see the full depths our own own universe fully, what's below the surface of our conscious mind. To accept determinism is not to deny that these worlds exist -- instead, it is simply the recognition that these internal worlds are inextricably linked to the external one in something of a twisted, tangled braid of cause and effect, of action and reaction, that can never be separated. But to ascribe free will is to do exactly that -- to rip and tear this internal world, the self from its past and the external world that birthed it, hold it up to the light, &lt;em&gt;judge&lt;/em&gt; it based on it's surface appearance, and conclude that it is the way it is -- all its perfection or imperfections, defects, smooth or rough edges -- simply because that's the way it is and always has been. I think this is a great tragedy in our understanding of the human condition.&lt;/p&gt;
+    &lt;p&gt;If the world is indeed a great play and we are the actors, then at least the script is one that we write ourselves and are written by every moment.  We are simultaneously the script and the actors, the code and the machine, all in one, tangled together -- for in reality there is no code, and there is no machine. There is only the great, vast universe, and we are simply a teeny part of it. I have had the immense privilege of a good life so far, but many, many others have not. That is why I make it the script of my life to explore what I can of this great and vast universe, to discover its secrets, and hopefully harness them to help people who were not as lucky as me. Life may be cruel, violent, and ridden with suffering, but I think it also has the capacity to be beautiful, and I, through my deterministic wandering path through the world, hope to spread this beauty to others and also learn from other's beauty, through my work.&lt;/p&gt;
+    &lt;p&gt;One of the worst feelings in the world is being blamed for something that, even if it was deemed your fault, felt like you had no control over. For how can you improve? If you couldn't have done better, and if there is something blocking you from doing better in the future, how can you magically fix the problem? It starts as a visceral feeling of unfairness - that you have been wronged. It simmers deep within you, festers, and becomes hatred, jealously, anger, and explodes outward in a fit of rage in which you make the same mistakes as the ones who made it to you. The cycle of retirbution and vengeance is perpetuated onwards. I think that ultimately it is this feeling which creates a huge amout of hatred, resentment, and depression in the world.&lt;/p&gt;
+    &lt;p&gt;We are made of more than 10^23 atoms. When I first saw this number in my chemistry class, I was shocked. This is an astoundingly, mind-numbingly large number. Those 10^23 atoms make up around 10^13 cells, which each contain &lt;em&gt;billions&lt;/em&gt; of different kinds of proteins, which are no means simple themselves, as they are tiny machines that fold, bind, catalyze, move cargo, and copy information to and fro. Every second, your body executes about 10²¹–10²² enzyme-catalyzed reactions similar in magnitude to the number of stars in the &lt;em&gt;entire observable universe&lt;/em&gt;. Just considering our brains, which have about 10^15 neurononal synapses, each of which can be activated or not, producing We are more complex than the gravitational behavior of entire galaxies! And yet, when someone acts in a way that is unfamiliar to us, in a way where the deterministic mechanism by which their action came about is not immediately obvious, we have the ultimate hubris of thinking we know why they did it, without the slightest inkling of definitive proof, that we understand them and their moral character, their so-called &quot;essence&quot;. This is the ultimate flaw in our understanding of the human condition.&lt;/p&gt;
+    &lt;p&gt;Time and time again, we are told that the person who chose differently, acted differently, or even thought differently that our expectations is the enemy. That the moral of the story is that the hero is good and the villain is evil. Sure, maybe there are some attempts to sympathize with the villain; maybe the villain was bullied as a child, abused by their parents, or had some traumatic life event which changed them. But in the end, these details don't really matter. Everyone, we say, has the ability to choose to do other than evil, and the villain simply didn't, and that's that.&lt;/p&gt;
+    &lt;p&gt;I can't help but feel that we have taken away the wrong moral from these stories. The real enemy is not the villain; it is not even a single person. The  real enemy is the multitude of life conditions, whether societal, genetic, environmental, etc., which produced the villain. It's our desire to judge, control, and make quick energy-saving judgements, to the exclusion and detriment of others. Also, substances and conditions that are detrimental to our health, various genes that code for harmful traits, such as aggression,&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Talent, Hard Work, and Passion</title>
+      <link>https://asuradev99.github.io/blog/posts/talent-hard-work-passion.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/talent-hard-work-passion.html</guid>
+      <pubDate>Tue, 26 Sep 2023 12:00:00 GMT</pubDate>
+      <category>philosophy</category>
+      <category>academics</category>
+      <description>I happen to disagree with this philosophy, but younger me wrote it so I want to keep track of it. The distinction is often made between the hard worker and the talented individual. Comparisons such as &quot;work beats talent when talent doesn't work&quot; create a sense of competition…</description>
+      <content:encoded>&lt;p&gt;&lt;em&gt;I happen to disagree with this philosophy, but younger me wrote it so I want to keep track of it.&lt;/em&gt;&lt;/p&gt;
+
+    &lt;p&gt;The distinction is often made between the hard worker and the talented individual. Comparisons such as &quot;work beats talent when talent doesn't work&quot; create a sense of competition between those who are innately gifted and those who work hard. I think it is certainly true, to some extent, that one must possess at least a bit of both of these qualities, especially hard work, to be successful in their chosen pursuit. But I think that there is perhaps another quality which is far more important than either of them. This is passion. It is the person who loves the thing they do, who does it not to prove that they are the best, or they work the hardest; not to dazzle others by the breadth and depth of their accomplishment, but merely because. Because the thing under study is so fascinating that one can become lost in it without further motive.&lt;/p&gt;
+
+    &lt;p&gt;Talent without passion is initially impressive, yes, but peters out eventually when the gifted individual realizes that they no longer want to pursue it. Hard work without passion is akin to working for the sake of working, and will lead to a similar burnout to the first scenario. It is only those with a deep, persevering passion for what they do who will overcome any challenge to their study or setback to their progress, despite not being the hardest workers or the most talented people.&lt;/p&gt;
+
+    &lt;p&gt;I would like to hope that I am of this third kind in my pursuit of physics, mathematics, and computer science. If I must settle on one of the three, it would be, without question, the third.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Snails</title>
+      <link>https://asuradev99.github.io/blog/posts/snails.html</link>
+      <guid isPermaLink="true">https://asuradev99.github.io/blog/posts/snails.html</guid>
+      <pubDate>Mon, 15 May 2023 12:00:00 GMT</pubDate>
+      <category>emergence</category>
+      <category>programming</category>
+      <description>Today I discovered snails. Not your run-of-the-mill, vegetable-eating garden snails, oh no. I made them. Accidentally of course, as I was never intending to do so. I was fiddling around with me and Grant's force-directed graph simulation and I found that using a different…</description>
+      <content:encoded>&lt;p&gt;Today I discovered snails. Not your run-of-the-mill, vegetable-eating garden snails, oh no. I made them. Accidentally of course, as I was never intending to do so. I was fiddling around with me and Grant&amp;#39;s force-directed graph simulation and I found that using a different collision detection method (reversing gravity instead of generating forces) when two particles got close to each other made them pair up into groups of two or three and move with a relatively constant speed in a certain direction, looking like a small creature, a snail or a slug. Keep in mind that this was not due to the lack of friction in my universe (the cool-off constant was 0.99), it was simply a property of not calculating collisions correctly and thus violating the conservation of momentum. Funny how simple rules (or deviations from them, as it seems) can lead to fascinating results.&lt;/p&gt;</content:encoded>
+    </item>
+  </channel>
+</rss>

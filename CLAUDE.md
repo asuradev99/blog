@@ -16,8 +16,10 @@ rebuilds each page into an app shell at runtime (topbar, post tree, tag list).
    subdirectories (`tools/new-post.js` writes to `posts/<dir>/`, which doesn't match
    the existing layout).
 2. Run `node tools/generate-manifest.js` — this regenerates `posts/index.json`, which
-   drives the post list, tree and tags. It is generated; never hand-edit it.
-3. Commit both the post and the regenerated `index.json`.
+   drives the post list, tree and tags, and `feed.xml`, the RSS feed. Both are
+   generated; never hand-edit them. The feed leaves out posts tagged `daily`
+   (`FEED_EXCLUDE_TAGS` in the script).
+3. Commit the post, the regenerated `index.json` and `feed.xml`.
 
 ### Post file shape
 
