@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-29T04:57:34.386Z",
+  "generated": "2026-12-29T06:37:44.579Z",
   "posts": [
+    {
+      "title": "Why the Problem of Free Will and Moral Responsibility Matters",
+      "path": "posts/why-free-will-matters.html",
+      "tags": [
+        "free will",
+        "philosophy"
+      ],
+      "date": "2026-12-29"
+    },
     {
       "title": "An argument against moral responsibility: outline (WIP)",
       "path": "posts/argument-against-moral-responsibility.html",
